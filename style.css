@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0d1014;
+  color: #e5e7eb;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+#contenidor-joc {
+  position: relative;
+  width: 840px;
+  max-width: 100%;
+  background: #141920;
+  border: 2px solid #2b3544;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+}
+
+#hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #0b0e13;
+  border-bottom: 1px solid #26303d;
+  font-size: 13px;
+}
+
+.stat b {
+  color: #38bdf8;
+}
+
+.stat.racha b {
+  color: #facc15;
+}
+
+#avis-tactic {
+  position: absolute;
+  top: 56px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  color: #facc15;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 6px #000;
+  pointer-events: none;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1c222b;
+  cursor: crosshair;
+}
+
+.pantalla-overlay {
+  position: absolute;
+  inset: 41px 0 36px 0;
+  background: rgba(10, 13, 18, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 24px;
+  text-align: center;
+  z-index: 10;
+}
+
+.ocult {
+  display: none;
+}
+
+h1 {
+  font-size: 40px;
+  letter-spacing: 3px;
+  color: #f8fafc;
+}
+
+.subtitol {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.selector-classe p {
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.botons-classe {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.btn-classe {
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  padding: 9px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.btn-classe.actiu,
+.btn-classe:hover {
+  background: #0284c7;
+  border-color: #7dd3fc;
+  color: #fff;
+}
+
+.btn-principal {
+  background: #eab308;
+  color: #0f172a;
+  border: none;
+  padding: 12px 26px;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-principal:hover {
+  background: #facc15;
+}
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  padding: 9px 12px;
+  background: #0b0e13;
+  border-top: 1px solid #26303d;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+#controls b {
+  color: #e2e8f0;
+}
