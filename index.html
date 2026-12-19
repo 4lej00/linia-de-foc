@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Línia de Foc | Call of Duty en Valencià</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="contenidor-joc">
+    <!-- Barra superior del HUD -->
+    <header id="hud">
+      <div class="stat">SALUT: <b id="salut">100</b></div>
+      <div class="stat">ARMA: <b id="nom-arma">FUSIL D'ASSALT</b></div>
+      <div class="stat">MUNICIÓ: <b id="municio">30</b> / <span id="municio-max">30</span></div>
+      <div class="stat">BAIXES: <b id="baixes">0</b></div>
+      <div class="stat racha">RATXA: <b id="ratxa">0</b></div>
+    </header>
+
+    <!-- Avisos tàctics (recàrrega, UAV, etc.) -->
+    <div id="avis-tactic"></div>
+
+    <!-- Pantalla del joc -->
+    <canvas id="joc" width="840" height="520"></canvas>
+
+    <!-- Menú inicial superposat -->
+    <section id="menu-inici" class="pantalla-overlay">
+      <h1>LÍNIA DE FOC</h1>
+      <p class="subtitol">OPERACIÓ TERRA VALENCIANA — EDICIÓ GRATUÏTA</p>
+
+      <div class="selector-classe">
+        <p>TRIA EL TEU EQUIPAMENT:</p>
+        <div class="botons-classe">
+          <button class="btn-classe actiu" data-arma="fusil">FUSIL (Equilibrat)</button>
+          <button class="btn-classe" data-arma="escopeta">ESCOPETA (Curt abast)</button>
+          <button class="btn-classe" data-arma="subfusil">SUBFUSIL (Ràpid)</button>
+        </div>
+      </div>
+
+      <button id="btn-jugar" class="btn-principal">ENTRAR EN COMBAT</button>
+    </section>
+
+    <!-- Pantalla de derrota -->
+    <section id="menu-derrota" class="pantalla-overlay ocult">
+      <h2>CAIGUT EN COMBAT</h2>
+      <p>Baixes confirmades: <b id="baixes-finals">0</b></p>
+      <p>Millor ratxa: <b id="ratxa-final">0</b></p>
+      <button id="btn-reiniciar" class="btn-principal">TORNAR A DESPLEGAR</button>
+    </section>
+
+    <!-- Peu amb controls -->
+    <footer id="controls">
+      <span><b>WASD</b> Moure</span>
+      <span><b>Ratolí</b> Apuntar / Disparar</span>
+      <span><b>R</b> Recarregar</span>
+      <span><b>1 / 2 / 3</b> Canviar d'arma</span>
+      <span><b>E</b> Activar Ratxa</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
